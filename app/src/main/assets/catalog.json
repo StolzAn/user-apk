@@ -1,0 +1,36 @@
+[
+  {
+    "id": "demo-film",
+    "title": "Добавьте своё видео",
+    "category": "Фильмы",
+    "type": "film",
+    "description": "Замените этот пример своими данными и RUTUBE-ссылкой.",
+    "rutubeUrl": "",
+    "posterUrl": "",
+    "season": 0,
+    "episode": 0
+  },
+  {
+    "id": "demo-cartoon",
+    "title": "Пример мультфильма",
+    "category": "Мультфильмы",
+    "type": "film",
+    "description": "Демонстрационная карточка.",
+    "rutubeUrl": "",
+    "posterUrl": "",
+    "season": 0,
+    "episode": 0
+  },
+  {
+    "id": "demo-series-1",
+    "title": "Пример мультсериала — серия 1",
+    "category": "Мультсериалы",
+    "type": "episode",
+    "seriesTitle": "Пример мультсериала",
+    "description": "Добавьте RUTUBE-ссылку и номер сезона/серии.",
+    "rutubeUrl": "",
+    "posterUrl": "",
+    "season": 1,
+    "episode": 1
+  }
+]
